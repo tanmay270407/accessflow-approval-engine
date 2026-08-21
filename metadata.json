@@ -1,0 +1,6 @@
+{
+  "name": "AccessFlow",
+  "description": "AI-parsed, human-approved access and request automation system for front-desk and admin teams with dual Notion & Firestore sync, role-based approvals, and automated notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
